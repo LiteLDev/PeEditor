@@ -16,6 +16,9 @@ tags = []
 side = "server"
 platform = "win-x64"
 
+[variants."".deps]
+"@library" = "*"
+
 [[variants."".assets]]
 type = "zip"
 urls = ["https://{{id}}/releases/download/v{{version}}/peeditor-windows-x64.zip"]
@@ -24,6 +27,9 @@ place = [{ src = "PeEditor.exe", dest = "PeEditor.exe" }]
 [[variants.""]]
 side = "client"
 platform = "win-x64"
+
+[variants."".deps]
+"@library" = "*"
 
 [[variants."".assets]]
 type = "zip"
